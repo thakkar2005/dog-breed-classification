@@ -1,7 +1,7 @@
 # Dog Breed Classifier (120 breeds)
 Transfer learning on 20,580 dog images, with a Gradio app.
 
-![App](app_screenshot.png)
+![App](app_screenshot.png.png)
 
 ## Model comparison (validation, frozen backbone)
 | Model | Top-1 | Top-5 |
